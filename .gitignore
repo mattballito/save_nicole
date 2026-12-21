@@ -1,0 +1,8 @@
+# Allowlist: only the tool is tracked. Saves, backups, third-party clones and
+# key material stay out of the repository.
+/*
+!/.gitignore
+!/README.md
+!/tool/
+tool/keys.json
+__pycache__/
